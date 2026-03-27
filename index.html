@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>Ferrel & Aurell — Our Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="curtain" id="curtain"></div>
+
+  <!-- SCENE 1: DASHBOARD -->
+  <div class="scene active" id="scene-dashboard">
+    <div class="petals" id="petals"></div>
+    <div class="dashboard-inner">
+      <p class="dash-eyebrow">Our Love Story</p>
+      <h1 class="dash-title">Ferrel <span class="amp">&</span> Aurell</h1>
+      <div class="dash-divider"></div>
+      <button class="start-btn" id="start-btn">
+        <span class="start-btn-icon"></span>
+        <span class="start-btn-text">Begin Our Story</span>
+      </button>
+      <p class="dash-date">Since <span>2025</span> — celebrating <span>28 March 2026</span></p>
+    </div>
+  </div>
+
+  <!-- SCENE 2: QUIZ (Multiple Choice) -->
+  <div class="scene" id="scene-quiz">
+    <div class="quiz-shell">
+      <button class="back-btn" id="quiz-back-btn">← Back</button>
+      <div class="quiz-progress" id="quiz-progress"></div>
+      <p class="quiz-qnum" id="quiz-qnum">Question 1 of 6</p>
+      <h2 class="quiz-question" id="quiz-question"></h2>
+      <div class="quiz-options" id="quiz-options"></div>
+      <button class="quiz-next-btn" id="quiz-next-btn">
+        <span>Continue</span>
+        <span class="arrow">→</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SCENE 3: SCORE -->
+  <div class="scene" id="scene-score">
+    <div class="score-card">
+      <p class="ai-eyebrow">Quiz Results</p>
+      <div class="score-display">
+        <span class="score-num" id="score-num">0</span>
+        <span class="score-denom" id="score-denom">/6</span>
+      </div>
+      <p class="score-label" id="score-label"></p>
+      <div class="score-review" id="score-review"></div>
+      <button class="start-btn" id="score-continue-btn">
+        <span class="start-btn-icon"></span>
+        <span class="start-btn-text">See Message</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="scene" id="scene-ai">
+    <div class="ai-card">
+      <p class="ai-eyebrow">My Message For You</p>
+      <h2 class="ai-title">To <em>Aurell...</em></h2>
+      <div class="ai-divider"></div>
+      <div id="ai-loading" class="ai-loading" style="display:flex; gap:8px;">
+        <div class="ai-dot"></div>
+        <div class="ai-dot"></div>
+        <div class="ai-dot"></div>
+        <span>Composing...</span>
+      </div>
+      <p class="ai-para" id="ai-para" style="display:none;"></p>
+      <button class="start-btn" id="ai-enter-btn" style="display:none;">
+        <span class="start-btn-icon"></span>
+        <span class="start-btn-text">Enter Our World</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- SCENE 5: ROADMAP -->
+  <div class="scene" id="scene-roadmap">
+    <div class="roadmap-bg" id="roadmap-bg"></div>
+    <div class="hanging-title">
+      <span class="hanging-main">Ferrel <em>&</em> Aurell</span>
+    </div>
+    <button class="back-btn roadmap-back" id="roadmap-back-btn">← Back</button>
+    <div class="zoom-controls">
+      <button class="zoom-btn" id="zoom-out">−</button>
+      <span class="zoom-level" id="zoom-level">150%</span>
+      <button class="zoom-btn" id="zoom-in">+</button>
+    </div>
+    <div class="road-viewport" id="road-viewport">
+      <div class="road-world" id="road-world"></div>
+    </div>
+    <div class="scroll-hint" id="scroll-hint">
+      <span class="scroll-hint-text">SCROLL / DRAG → TRAVEL</span>
+    </div>
+  </div>
+
+  <!-- MODAL with Collage -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-card" id="modal-card">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div class="modal-gallery" id="modal-gallery">
+        <div class="modal-main-view" id="modal-main-view">
+          <img id="modal-main-img" src="" alt="" />
+        </div>
+        <div class="modal-thumbs" id="modal-thumbs"></div>
+      </div>
+      <div class="modal-info">
+        <p class="modal-num" id="modal-num"></p>
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-date" id="modal-date"></p>
+        <div class="modal-divider"></div>
+        <p class="modal-desc" id="modal-desc"></p>
+        <p class="modal-para" id="modal-para"></p>
+      </div>
+    </div>     
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
